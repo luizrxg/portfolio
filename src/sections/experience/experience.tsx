@@ -460,6 +460,24 @@ export default function Experience() {
         opacity: 1,
       }
     )
+
+    gsap.fromTo(
+      '#job-4',
+      {
+        filter: 'blur(100px)',
+        opacity: 0,
+      },
+      {
+        scrollTrigger: {
+          trigger: '#job-4',
+          start: 'top bottom',
+          end: '+=500',
+          scrub: 1
+        },
+        filter: 'blur(0px)',
+        opacity: 1,
+      }
+    )
   }, { scope: container })
 
 
@@ -727,6 +745,49 @@ export default function Experience() {
           <span>Jest</span>
           <span>Git</span>
           <span>Figma</span>
+        </aside>
+      </div>
+
+      <div
+        id="job-4"
+        className="job"
+      >
+        <GlassSurface
+          width={600}
+          height={323}
+          borderRadius={45}
+          displace={2}
+          distortionScale={-180}
+          redOffset={0}
+          greenOffset={10}
+          blueOffset={50}
+          brightness={100}
+          opacity={0.5}
+          mixBlendMode="screen"
+          isDarkMode={true}
+        />
+        <h1>NTT DATA</h1>
+        <h2>
+          <span>Full-stack Mid-Level Developer</span>
+          <span>•</span>
+          <span>Present</span>
+        </h2>
+        <aside className="tags">
+          <span>React</span>
+          <span>SASS</span>
+          <span>Node.js</span>
+          <span>Nest.js</span>
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>DynamoDB</span>
+          <span>REST APIs</span>
+          <span>Jest</span>
+          <span>Playwright</span>
+          <span>Webpack</span>
+          <span>Docker</span>
+          <span>GitLab</span>
+          <span>Jenkins</span>
+          <span>Jira</span>
         </aside>
       </div>
     </div>

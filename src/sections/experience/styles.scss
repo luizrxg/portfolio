@@ -275,12 +275,12 @@
 
 #job-1 {
   left: 200px;
-  bottom: 2500px;
+  bottom: 3500px;
 }
 
 #job-2 {
   right: 200px;
-  bottom: 1500px;
+  bottom: 2500px;
   text-align: end;
   align-items: end;
 
@@ -291,7 +291,18 @@
 
 #job-3 {
   left: 200px;
+  bottom: 1500px;
+}
+
+#job-4 {
+  right: 200px;
   bottom: 500px;
+  text-align: end;
+  align-items: end;
+
+  & > .tags {
+    justify-content: end;
+  }
 }
 
 @keyframes fire-movement {
